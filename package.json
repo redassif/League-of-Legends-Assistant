@@ -1,0 +1,17 @@
+{
+  "name": "ai-game-assistant",
+  "version": "1.0.0",
+  "description": "AI-powered League of Legends assistant widget",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "dotenv": "^16.4.7",
+    "electron-store": "^8.2.0"
+  },
+  "devDependencies": {
+    "electron": "^34.0.0"
+  }
+}
